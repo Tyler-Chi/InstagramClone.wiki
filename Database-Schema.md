@@ -18,7 +18,7 @@
 | ------------- | ------------- | ----------- |
 | id           | integer  | not null, primary key |
 | description  | string | not null, indexed |
-| img_url  | string | indexed(not necessary, should have default |
+| img_url  | string | indexed |
 | author_id | integer | not null, indexed |
 | created_at  | datetime | not null |
 |updated_at | datetime | not null|
