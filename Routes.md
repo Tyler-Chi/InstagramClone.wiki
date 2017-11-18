@@ -24,7 +24,7 @@ HTML#
 - POST /api/likes - like a post
 - DELETE /api/likes - unlike a post
 
-#Frontend Routes#
+# Frontend Routes #
 - /login
 - /signup
 - /feed - post feed, homepage
