@@ -1,9 +1,9 @@
-Routes# 
+# Routes# 
 
 HTML# 
 - GET / StaticPagesController#root
 
-API Endpoints #
+# API Endpoints #
 
 **users**
 - GET /api/users - returns the user information for the user search feature
@@ -24,7 +24,7 @@ API Endpoints #
 - POST /api/likes - like a post
 - DELETE /api/likes - unlike a post
 
-Frontend Routes#
+#Frontend Routes#
 - /login
 - /signup
 - /feed - post feed, homepage
