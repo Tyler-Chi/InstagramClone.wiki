@@ -1,2 +1,38 @@
+
+
 * Root
   * App
+      * NavBar
+      * Mainpage
+      * Footer
+
+NavBar
+* NavBar
+  * Components:
+     * State: session
+
+# Posts
+
+* PostIndexContainer + PostIndex
+   * Route: /#/dashboard
+   * State: posts,users
+   * Components:
+      * PostIndexItem
+         *State: posts[:id] , users[:id] , ui
+
+*Profile Index Container + Post Index
+   * Route: /#/users/:userId
+   * State : posts, users
+   * Components:
+      * PostIndexItem
+          *State: posts[:id], users[:id], ui
+* PostShowContainer + PostShow
+  * Route: /#/posts/:postId
+  * State: posts[:id] , users[:id], ui
+
+* PostFormContainer + PostForm
+   * Route: /#/chirps/new
+   * State: errors.postForm
+
+# Session
+      
