@@ -58,7 +58,6 @@
       img_url: "sample_picture"
 
     }
-  }
 
     currently_following: [1,5,8,11,23,57]
 
