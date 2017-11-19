@@ -43,7 +43,7 @@
         img_url: "sample_picture"
       }
     }
-  },
+    },
       ui: {
     loading: true/false
   },
