@@ -1,4 +1,4 @@
-{
+{  
   entities: {
     posts: {
       1: {
