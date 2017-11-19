@@ -46,11 +46,11 @@
     },
       ui: {
     loading: true/false
-  },
+    },
       errors: {
     login: ["Incorrect username/password combination"],
     chirpForm: ["Post img_url cannot be blank"],
-  },
+    },
       session: {
     currentUser: {
       id: 57,
@@ -60,7 +60,7 @@
     }
   }
 
-  currently_following: [1,5,8,11,23,57]
+    currently_following: [1,5,8,11,23,57]
 
   //not sure if I should have every user follow themselves?
 
