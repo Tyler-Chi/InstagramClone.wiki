@@ -1,4 +1,4 @@
-`{
+    {
   entities: {
     posts: {
       1: {
@@ -64,5 +64,4 @@
 
   //not sure if I should have every user follow themselves?
 
-}
-`
+    }
