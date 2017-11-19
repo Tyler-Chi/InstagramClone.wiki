@@ -7,7 +7,7 @@
 -users can create, view (index and show), and edit pictures (the descriptions)
 -adequate styling
 -smooth, bug-free navigation
--adequate, and appropriate seeds to demonstrate the feature.
+-adequate, and appropriate seeds to demonstrate the feature.  
 **5. Likes**  
 -users can 'like' pictures, and the like count is displayed for each chirp
 -adequate styling
