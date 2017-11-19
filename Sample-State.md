@@ -44,14 +44,14 @@
       }
     }
   },
-  ui: {
+      ui: {
     loading: true/false
   },
-  errors: {
+      errors: {
     login: ["Incorrect username/password combination"],
     chirpForm: ["Post img_url cannot be blank"],
   },
-  session: {
+      session: {
     currentUser: {
       id: 57,
       username: "smol_doggo",
