@@ -7,7 +7,6 @@
 | img_url  | string | indexed(not necessary, should have default |
 | password_digest  | string | not null, indexed |
 | session_token  | string | not null, indexed, unique |
-|followed_users_ids| array | not null, indexed|
 | created_at  | datetime | not null |
 |updated_at | datetime | not null|
 
@@ -19,7 +18,7 @@
 | id           | integer  | not null, primary key |
 | description  | string | not null, indexed |
 | img_url  | string | indexed |
-| author_id | integer | not null, indexed |
+| author_id | integer | not null, indexed, foreign_key |
 | created_at  | datetime | not null |
 |updated_at | datetime | not null|
 
