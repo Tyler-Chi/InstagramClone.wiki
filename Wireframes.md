@@ -1,1 +1,1 @@
---
+![](https://github.com/Tyler-Chi/InstagramClone/blob/master/mainPage.jpg)
