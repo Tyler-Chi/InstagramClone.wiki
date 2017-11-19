@@ -33,3 +33,12 @@
 | post_id  | integer | not null, indexed, foreign_key |
 | created_at  | datetime | not null |
 |updated_at | datetime | not null|
+
+**follows**
+| column name  | data type | details |
+| ------------- | ------------- | ----------- |
+| id           | integer  | not null, primary key |
+| follower_id  | integer | not null, indexed, foreign_key |
+| followee_id  | integer | not null, indexed, foreign_key |
+| created_at  | datetime | not null |
+|updated_at | datetime | not null|
