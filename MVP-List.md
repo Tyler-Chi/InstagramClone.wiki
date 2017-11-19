@@ -13,6 +13,10 @@
 -adequate styling
 smooth, but-free navigation
 -adequate and appropriate seeds to demonstrate the feature
+
+5.5 Follows
+-users can 'follow' other users
+
 6. Dashboard and profile
 -users have a private dashboard, where they can view pictures of the users they follow.
 -adequate styling
