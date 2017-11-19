@@ -35,6 +35,7 @@
 |updated_at | datetime | not null|
 
 **follows**
+
 | column name  | data type | details |
 | ------------- | ------------- | ----------- |
 | id           | integer  | not null, primary key |
