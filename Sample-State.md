@@ -1,5 +1,5 @@
     {
-  entities: {
+    entities: {
     posts: {
       1: {
         id: 1,
