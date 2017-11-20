@@ -49,7 +49,7 @@
     },
       errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Post img_url cannot be blank"],
+    postForm: ["Post img_url cannot be blank"],
     },
       session: {
     currentUser: {
