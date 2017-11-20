@@ -32,7 +32,7 @@
   * State: posts[:id] , users[:id], ui
 
 * PostFormContainer + PostForm
-   * Route: /#/chirps/new
+   * Route: /#/posts/new
    * State: errors.postForm
 
 # Session
