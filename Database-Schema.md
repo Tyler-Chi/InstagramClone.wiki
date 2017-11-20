@@ -45,9 +45,9 @@
 
 
 
-OPTIONAL COMMENTS, NOT IN MVPs
 
-**comments**
+
+**comments(optional)**
 
 | column name  | data type | details |
 | ------------- | ------------- | ----------- |
