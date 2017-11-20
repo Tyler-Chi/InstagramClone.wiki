@@ -3,8 +3,8 @@
 **1. New Account creation, login, and guest/demo login**  
 **2. A Production readme**  
 **3. Web App hosted on Heroku**  
-**4. Pictures:**  
--users can create, view (index and show), and edit pictures (the descriptions)
+**4. Posts:**  
+-users can create, view (index and show), and edit posts (the descriptions)
 -adequate styling
 -smooth, bug-free navigation
 -adequate, and appropriate seeds to demonstrate the feature.  
