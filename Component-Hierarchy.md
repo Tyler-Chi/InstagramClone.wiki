@@ -6,10 +6,11 @@
       * Mainpage
       * Footer
 
-NavBar
+# NavBar
+
 * NavBar
   * Components:
-     * State: session
+     * `SessionButtonsContainer + SessionButtons` (these are signin/signout)
 
 # Posts
 
