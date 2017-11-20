@@ -1,6 +1,6 @@
 Welcome to the InstagramClone wiki!
 
-[Component Hierarchy](https://github.com/Tyler-Chi/InstagramClone/wiki/Component-Hierachy)  
+[Component Hierarchy](https://github.com/Tyler-Chi/InstagramClone/wiki/Component-Hierarchy)  
 [Database Schema](https://github.com/Tyler-Chi/InstagramClone/wiki/Database-Schema)  
 [MVP-List](https://github.com/Tyler-Chi/InstagramClone/wiki/MVP-List)  
 [Routes](https://github.com/Tyler-Chi/InstagramClone/wiki/Routes)  
