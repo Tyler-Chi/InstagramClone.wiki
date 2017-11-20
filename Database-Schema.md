@@ -44,6 +44,9 @@
 |updated_at | datetime | not null|
 
 
+
+OPTIONAL COMMENTS, NOT IN MVPs
+
 **comments**
 
 | column name  | data type | details |
