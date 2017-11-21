@@ -14,11 +14,12 @@
 smooth, bug-free navigation
 -adequate and appropriate seeds to demonstrate the feature
 
-**6. Follows**  
--users can 'follow' other users
+**6. Comments**  
+-users can 'comment' on posts
 
-**7. Dashboard and profile**  
+**7. Following, Dashboard and profile**  
 -users have a private dashboard, where they can view pictures of the users they follow.
 -adequate styling
 -smooth, bug-free navigation
 -adequate and appropriate seeds to demonstrate the features.
+-users can follow other users
