@@ -49,3 +49,5 @@
   * Components:
      * UserSearchIndexItem
      * State: none 
+
+ask if comments should be nested under photo index/photo show, because each of the photos have comments. 
