@@ -13,7 +13,6 @@ Welcome to the InstagramClone wiki!
 
 [Database Schema](https://github.com/Tyler-Chi/InstagramClone/wiki/Database-Schema)  
 
-
-
-
+Heroku Link: 
+https://image-in.herokuapp.com/#/
 
